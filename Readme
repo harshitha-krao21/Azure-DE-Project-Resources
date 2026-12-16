@@ -1,3 +1,1 @@
-This folder contain all the required datasets
-
-It also contains the code that generated the data
+A healthcare Azure Data Engineering project demonstrating cloud-based data ingestion, transformation, and processing using Azure Data Factory, Azure Data Lake Storage Gen2, Azure Databricks, PySpark, and Delta Lake. Implements a Medallion Architecture (Bronze, Silver, Gold) with data quality checks, incremental loading, and analytics-ready datasets.
